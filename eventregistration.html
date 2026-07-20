@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holloway-WEB140 Final - Event Registration Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+<link rel="stylesheet" href="https://use.typekit.net/tqw1gsm.css">
+<link rel="stylesheet" href="https://use.typekit.net/tqw1gsm.css">
+</head>
+<body>
+<header>
+  <div class="header-container"> 
+    <h1 class="brand-heading">
+      <img src="https://i.postimg.cc/C5njCjqy/sprout-grow-horizontal-524-transparent.png" alt="Sprout & Grow Logo" class="header-logo">
+    </h1>
+    <form class="search-form" action="#" method="get">
+      <input type="search" id="search" placeholder="Something Specific?">
+      <button type="submit" title="Search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+    </form>
+    <div class="header-actions">
+      <a href="#login" class="search-signin-btn">Log In | Join Us</a>
+      <a href="#Cart" class="search-Cart-btn" title="My Cart">
+        <i class="fa-solid fa-shopping-cart"></i>
+      </a>
+    </div>
+  </div> 
+  <!-- ========================================== -->
+<!-- NAVIGATION BAR                             -->
+<!-- ========================================== -->
+<nav class="nav bar">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="products.html">Products</a></li>
+    <li><a href="events.html">Events</a></li>
+  </ul>
+</nav>
+</header>
+<main>
+  <!-- ========================================== -->
+<!-- Page: Event Registration (eventregistration.html)                -->
+<!-- Project: WEB140 Final               -->
+<!-- Description: Allow users to register for upcoming events -->
+<!-- ========================================== -->
+<section id="Event-Registration">
+  <div class="registration-container">
+    <div class="registration-card">
+      <h2>Register for an Event</h2>
+      <p>Fill out the form below to secure your spot. Spaces are limited!</p>
+      <form class="registration-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="first-name">First Name</label>
+            <input type="text" id="first-name" name="first-name" placeholder="John" required>
+          </div>
+          <div class="form-group">
+            <label for="last-name">Last Name</label>
+            <input type="text" id="last-name" name="last-name" placeholder="Doe" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="johndoe@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="(555) 555-5555" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="event-select">Select Your Event</label>
+          <select id="event-select" name="event-select" required>
+            <option value="" disabled selected>Choose a workshop...</option>
+            <option value="potting">Spring Potting Workshop • April 11</option>
+            <option value="succulent">Succulent Arrangement Class • May 14</option>
+            <option value="bonsai">Bonsai Styling Seminar • June 20</option>
+          </select>
+        </div>
+        <button type="submit" class="submit-reg-btn">Submit Registration</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+<!-- ========================================== -->
+<!-- FOOTER                                     -->
+<!-- ========================================== -->
+<footer>
+    <div id="Copyright">
+      <p>© 2026 Sprout & Grow. All Rights Reserved.</p>
+      <p>
+        Connect with us: 
+        <a href="https://www.instagram.com/wtcc.web/" target="_blank" rel="noopener noreferrer">Instagram,</a>
+        <a href="https://x.com/waketechcc?lang=en" target="_blank" rel="noopener noreferrer">X/Twitter,</a>
+        <a href="https://www.facebook.com/waketechcc/" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </p>
+    </div>
+</footer>
+  </body>
+  </html>
